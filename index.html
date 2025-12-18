@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Elektryk Szczecin 24h - Usługi Elektryczne | Elektro Spec Przemysław Stefaniak</title>
+    <meta name="description" content="Profesjonalny elektryk w Szczecinie dostępny 24h. Awarie, instalacje elektryczne, pomiary, montaż oświetlenia. Szybko, tanio i solidnie. Tel: 663 003 223">
+    <meta name="keywords" content="elektryk szczecin, elektryk 24h, usługi elektryczne szczecin, awarie elektryczne, instalacje elektryczne, pomiary elektryczne, elektryk pogotowie">
+    <meta name="author" content="Przemysław Stefaniak - Elektro Spec">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Elektryk Szczecin 24h - Elektro Spec">
+    <meta property="og:description" content="Profesjonalne usługi elektryczne w Szczecinie. Dostępny 24/7. Tel: 663 003 223">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://elektryk24-elektro-spec.pl">
+    <meta property="og:locale" content="pl_PL">
+    
+    <!-- Structured Data - Local Business Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ElectricalContractor",
+        "name": "Elektro Spec - Przemysław Stefaniak",
+        "image": "https://elektryk24-elektro-spec.pl/logo.png",
+        "description": "Profesjonalne usługi elektryczne w Szczecinie",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Szczecin",
+            "addressCountry": "PL"
+        },
+        "telephone": "+48663003223",
+        "email": "przemo87878@wp.pl",
+        "priceRange": "79 zł - wizyta",
+        "openingHours": "Mo-Su 00:00-23:59",
+        "areaServed": {
+            "@type": "City",
+            "name": "Szczecin"
+        },
+        "sameAs": [
+            "https://www.facebook.com/elektrospec"
+        ]
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Header & Navigation -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="#home">
+                            <span class="logo-icon">⚡</span>
+                            <span class="logo-text">ELEKTRO SPEC</span>
+                        </a>
+                    </div>
+                    
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu mobilne">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home">Strona główna</a></li>
+                        <li><a href="#o-mnie">O mnie</a></li>
+                        <li><a href="#oferta">Oferta</a></li>
+                        <li><a href="#cennik">Cennik</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                    
+                    <a href="tel:663003223" class="btn-phone-header">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        663 003 223
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">Dostępny 24/7</span>
+                <h1>Elektryk Szczecin</h1>
+                <p class="hero-subtitle">Profesjonalne usługi elektryczne w Szczecinie i okolicach</p>
+                <p class="hero-description">Szybka reakcja na awarie, montaż instalacji, pomiary elektryczne i kompleksowe usługi elektrotechniczne. Gwarantuję profesjonalizm i przystępne ceny.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#oferta" class="btn btn-primary">Zobacz ofertę</a>
+                    <a href="tel:663003223" class="btn btn-secondary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        Zadzwoń teraz
+                    </a>
+                </div>
+                
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                        <span>Dostępność 24h</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                        <span>Doświadczenie</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        <span>Profesjonalizm</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#o-mnie">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <polyline points="19 12 12 19 5 12"></polyline>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- O mnie Section -->
+    <section id="o-mnie" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>O mnie</h2>
+                <p>Poznaj swojego elektryka</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Przemysław Stefaniak</h3>
+                    <h4>Elektro Spec</h4>
+                    <p>Witam serdecznie! Jestem profesjonalnym elektrykiem z wieloletnim doświadczeniem w branży elektrycznej. Świadczę kompleksowe usługi elektryczne na terenie Szczecina i okolic.</p>
+                    <p>Moja praca to pasja, dlatego każde zlecenie traktuję z najwyższą starannością. Gwarantuję szybką reakcję, solidne wykonanie oraz konkurencyjne ceny.</p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Dostępność</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Zadowolonych klientów</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">79 zł</div>
+                            <div class="stat-label">Przyjazd + diagnoza</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Oferta Section -->
+    <section id="oferta" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Oferta usług</h2>
+                <p>Kompleksowe usługi elektryczne dla domu i biznesu</p>
+            </div>
+            
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                        </svg>
+                    </div>
+                    <h3>Pomiary instalacji elektrycznych</h3>
+                    <p>Profesjonalne pomiary rezystancji izolacji, skuteczności ochrony przeciwporażeniowej oraz sprawdzenie parametrów instalacji.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path d="M12 1v6m0 6v6m6.36-12.36l-4.24 4.24m0 6l-4.24 4.24M23 12h-6m-6 0H1m18.36 6.36l-4.24-4.24m0-6l-4.24-4.24"></path>
+                        </svg>
+                    </div>
+                    <h3>Montaż oświetlenia</h3>
+                    <p>Montaż lamp, opraw LED, oświetlenia dekoracyjnego oraz systemów inteligentnego oświetlenia.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                    </div>
+                    <h3>Awarie i naprawy</h3>
+                    <p>Szybkie usuwanie awarii elektrycznych w mieszkaniach, domach i obiektach przemysłowych. Dostępny 24h.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Instalacje elektryczne</h3>
+                    <p>Kompleksowe wykonanie instalacji elektrycznych w mieszkaniach, domach, warsztatach i obiektach przemysłowych.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="9" y1="9" x2="15" y2="15"></line>
+                            <line x1="15" y1="9" x2="9" y2="15"></line>
+                        </svg>
+                    </div>
+                    <h3>Rozdzielnie elektryczne</h3>
+                    <p>Montaż, modernizacja i serwis rozdzielni elektrycznych. Dobór zabezpieczeń i osprzętu.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="M7 15h0M2 9.5h20"></path>
+                        </svg>
+                    </div>
+                    <h3>Domofony i monitoring</h3>
+                    <p>Instalacja i podłączanie domofonów, videodomofonów oraz systemów monitoringu wizyjnego.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Modernizacja instalacji</h3>
+                    <p>Unowocześnienie starych instalacji elektrycznych zgodnie z aktualnymi normami i przepisami.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Formalności energetyczne</h3>
+                    <p>Pomoc w załatwianiu formalności z zakładem energetycznym, przyłącza domów jednorodzinnych.</p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Pogotowie elektryczne</h3>
+                    <p>Szybka interwencja przy pilnych usterkach i awariach. Dostępny 24 godziny na dobę, 7 dni w tygodniu.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cennik Section -->
+    <section id="cennik" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cennik</h2>
+                <p>Przejrzyste i uczciwe ceny</p>
+            </div>
+            
+            <div class="pricing-cards">
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Najpopularniejsze</div>
+                    <h3>Wizyta diagnostyczna</h3>
+                    <div class="price">
+                        <span class="amount">79</span>
+                        <span class="currency">zł</span>
+                    </div>
+                    <p class="price-description">Przyjazd oraz stwierdzenie awarii</p>
+                    <ul class="price-features">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            Dojazd na miejsce
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            Diagnoza problemu
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            Wycena naprawy
+                        </li>
+                    </ul>
+                    <a href="tel:663003223" class="btn btn-primary">Zamów wizytę</a>
+                </div>
+
+                <div class="pricing-info">
+                    <h3>Indywidualna wycena</h3>
+                    <p>Koszt dalszych prac ustalamy indywidualnie po diagnozie problemu. Gwarantuję uczciwe ceny i transparentność rozliczeń.</p>
+                    
+                    <div class="pricing-benefits">
+                        <div class="benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Bez ukrytych kosztów</span>
+                        </div>
+                        <div class="benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Wycena przed rozpoczęciem prac</span>
+                        </div>
+                        <div class="benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Konkurencyjne ceny</span>
+                        </div>
+                        <div class="benefit-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Możliwość negocjacji</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Potrzebujesz elektryka?</h2>
+                <p>Skontaktuj się ze mną już teraz. Dostępny 24 godziny na dobę, 7 dni w tygodniu.</p>
+                <div class="cta-buttons">
+                    <a href="tel:663003223" class="btn btn-primary btn-lg">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        663 003 223
+                    </a>
+                    <a href="#kontakt" class="btn btn-secondary btn-lg">Formularz kontaktowy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt Section -->
+    <section id="kontakt" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Kontakt</h2>
+                <p>Skontaktuj się ze mną</p>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Elektro Spec</h3>
+                    <h4>Przemysław Stefaniak</h4>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <div>
+                                <span class="label">Telefon</span>
+                                <a href="tel:663003223">663 003 223</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <div>
+                                <span class="label">Email</span>
+                                <a href="mailto:przemo87878@wp.pl">przemo87878@wp.pl</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <div>
+                                <span class="label">Obszar działania</span>
+                                <span>Szczecin i okolice</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <div>
+                                <span class="label">Dostępność</span>
+                                <span>24 godziny / 7 dni w tygodniu</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <h3>Formularz kontaktowy</h3>
+                    <p>Wypełnij formularz, a odezwę się najszybciej jak to możliwe.</p>
+                    
+                    <div class="form-group">
+                        <label for="name">Imię i nazwisko *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Telefon</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Wiadomość *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">
+                        Wyślij wiadomość
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                    
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Elektro Spec</h4>
+                    <p>Profesjonalne usługi elektryczne w Szczecinie. Dostępny 24/7 dla Twojego bezpieczeństwa i komfortu.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Szybkie linki</h4>
+                    <ul>
+                        <li><a href="#home">Strona główna</a></li>
+                        <li><a href="#o-mnie">O mnie</a></li>
+                        <li><a href="#oferta">Oferta</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Usługi</h4>
+                    <ul>
+                        <li><a href="#oferta">Awarie elektryczne</a></li>
+                        <li><a href="#oferta">Instalacje</a></li>
+                        <li><a href="#oferta">Pomiary</a></li>
+                        <li><a href="#oferta">Modernizacje</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Kontakt</h4>
+                    <ul>
+                        <li><a href="tel:663003223">663 003 223</a></li>
+                        <li><a href="mailto:przemo87878@wp.pl">przemo87878@wp.pl</a></li>
+                        <li>Szczecin i okolice</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elektro Spec - Przemysław Stefaniak. Wszelkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="backToTop" class="back-to-top" aria-label="Powrót na górę">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
