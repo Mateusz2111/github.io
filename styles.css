@@ -188,13 +188,15 @@ ul {
 }
 
 .logo-img {
-    height: 50px;
+    height: 60px;
     width: auto;
     transition: var(--transition);
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
 }
 
 .logo-img:hover {
     transform: scale(1.05);
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15));
 }
 
 .logo-icon {
@@ -331,6 +333,39 @@ ul {
     position: relative;
     z-index: 2;
     max-width: 800px;
+}
+
+.hero-logo {
+    margin-bottom: 2rem;
+    animation: fadeInDown 1s ease-out;
+}
+
+.hero-logo img {
+    max-width: 200px;
+    height: auto;
+    margin: 0 auto;
+    filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.3));
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
 }
 
 .hero-badge {
@@ -951,12 +986,18 @@ ul {
 }
 
 .footer-logo {
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
 }
 
 .footer-logo img {
-    max-width: 150px;
+    max-width: 200px;
     height: auto;
+    filter: brightness(0) invert(1);
+    transition: var(--transition);
+}
+
+.footer-logo img:hover {
+    transform: scale(1.05);
 }
 
 .footer-bottom {
@@ -1044,6 +1085,14 @@ ul {
         display: none;
     }
     
+    .logo-img {
+        height: 50px;
+    }
+    
+    .hero-logo img {
+        max-width: 150px;
+    }
+    
     .hero h1 {
         font-size: 2.5rem;
     }
@@ -1081,6 +1130,14 @@ ul {
     :root {
         --spacing-lg: 3rem;
         --spacing-xl: 4rem;
+    }
+    
+    .logo-img {
+        height: 45px;
+    }
+    
+    .hero-logo img {
+        max-width: 120px;
     }
     
     .hero h1 {
